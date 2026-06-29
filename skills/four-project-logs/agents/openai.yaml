@@ -1,0 +1,4 @@
+interface:
+  display_name: "Four Project Logs"
+  short_description: "Maintain four canonical project logs"
+  default_prompt: "Use $four-project-logs to update the canonical project logs after this run."
